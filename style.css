@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #2b004f;
+  color: #fff;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3a006b;
+  padding: 15px 40px;
+}
+
+nav .logo {
+  color: gold;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: gold;
+}
+
+.hero {
+  height: 90vh;
+  background-image: url('https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content {
+  background: rgba(43, 0, 79, 0.7);
+  padding: 30px 50px;
+  border-radius: 15px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  color: gold;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 1.1rem;
+}
+
+.btn {
+  background-color: gold;
+  color: #2b004f;
+  padding: 10px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.page-content {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.page-content h2 {
+  color: gold;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.page-content p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.page-img {
+  width: 90%;
+  max-width: 900px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.collections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+.item {
+  background-color: #3a006b;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.item:hover {
+  transform: scale(1.05);
+}
+
+.item img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.item h3 {
+  color: gold;
+  padding: 15px;
+}
+
+footer {
+  background-color: #1b0034;
+  color: gold;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
